@@ -1,0 +1,17 @@
+# Large training artifacts (excluded except the final winning model, kept explicitly below)
+checkpoints_corridor_v3/
+checkpoints_corridor_v4/
+checkpoints_corridor_v5/*
+!checkpoints_corridor_v5/best_success_model.zip
+!checkpoints_corridor_v5/vecnormalize_best_success.pkl
+
+videos_corridor_v3/
+videos_corridor_v4/
+videos_corridor_v5/
+
+logs/
+*.log
+__pycache__/
+*.pyc
+*.pkl
+!checkpoints_corridor_v5/vecnormalize_best_success.pkl
